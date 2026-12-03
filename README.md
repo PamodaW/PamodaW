@@ -82,11 +82,8 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 <img src="https://img.shields.io/badge/Stickers-Cool--Dev--Assets--By--Pamo-0969da?style=for-the-badge&logo=github" alt="Stickers" />
 </a>
 </p>
-📊 GitHub Analytics
-<div align="center">
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=PamodaW&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="PamodaW's GitHub Stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PamodaW&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+
+
 <div align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=PamodaW&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
