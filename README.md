@@ -21,13 +21,13 @@
 </p>
 </div>
 
-## 👨‍💻 About Me
+## About Me
 
 I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on experience building scalable full-stack applications and enterprise Salesforce solutions.
-- 🔭 **What I Do:** Architecting end-to-end systems across Node.js, TypeScript, React, Angular, C#/.NET, and Salesforce (Apex, LWC, SOQL, Flows).
-- 🏢 **Industry Impact:** Engineered production solutions for Aware Recovery Care, RD Legal Funding LLC, and Sigmund Software.
-- 🎓 **Education:** Diploma & Higher National Diploma (HND) in Software Engineering — NIBM Sri Lanka.
-- 🌍 **Availability:** Open to Remote Full-Stack & Salesforce Engineering roles.
+- **What I Do:** Architecting end-to-end systems across Node.js, TypeScript, React, Angular, C#/.NET, and Salesforce (Apex, LWC, SOQL, Flows).
+- **Industry Impact:** Engineered production solutions for Aware Recovery Care, RD Legal Funding LLC, and Sigmund Software.
+- **Education:** Diploma & Higher National Diploma (HND) in Software Engineering — NIBM Sri Lanka.
+- **Availability:** Open to Remote Full-Stack & Salesforce Engineering roles.
 
 ## 🛠️ Tech Stack & Core Competencies
 
@@ -77,9 +77,8 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 
 ## 🌟 Featured Highlights & Open Source
 
-- 🤝 **Open-Source Contributions:** Active contributor to major Salesforce ecosystem libraries including [jsforce/jsforce](https://github.com/jsforce/jsforce) (Metadata Schema & Composite API fixes) and [simple-salesforce](https://github.com/simple-salesforce/simple-salesforce) (OAuth PKCE support).
-- 🏆 **Certifications & Achievements:** Explore my verified credentials, badges, and milestones in my [My-Achievements repository](https://github.com/PamodaW/My-Achievements).
-- 🎨 **Developer Assets:** Check out custom developer stickers and visual assets in [Cool-Dev-Assets-By-Pamo](https://github.com/PamodaW/Cool-Dev-Assets-By-Pamo).
+-  **Certifications & Achievements:** Explore my verified credentials, badges, and milestones in my [My-Achievements repository](https://github.com/PamodaW/My-Achievements).
+- **Developer Assets:** Check out custom developer stickers and visual assets in [Cool-Dev-Assets-By-Pamo](https://github.com/PamodaW/Cool-Dev-Assets-By-Pamo).
 <p align="left">
 <a href="https://github.com/PamodaW/My-Achievements">
 <img src="https://img.shields.io/badge/Certifications-My--Achievements-2ea44f?style=for-the-badge&logo=github" alt="Certifications" />
