@@ -29,12 +29,12 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 - **Education:** Diploma & Higher National Diploma (HND) in Software Engineering — NIBM Sri Lanka.
 - **Availability:** Open to Remote Full-Stack & Salesforce Engineering roles.
 
-## 🛠️ Tech Stack & Core Competencies
+## Tech Stack & Core Competencies
 
 <table>
 <tr>
 <td valign="top" width="50%">
-<h4>☁️ Salesforce Ecosystem</h4>
+<h4> Salesforce Ecosystem</h4>
 <p>
 <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square" />
 <img src="https://img.shields.io/badge/Apex-1798C1?style=flat-square" />
@@ -43,7 +43,7 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 <img src="https://img.shields.io/badge/Visualforce-1589EE?style=flat-square" />
 <img src="https://img.shields.io/badge/Flow_Builder-0070D2?style=flat-square" />
 </p>
-<h4>🎨 Frontend Development</h4>
+<h4> Frontend Development</h4>
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
@@ -54,14 +54,14 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 </p>
 </td>
 <td valign="top" width="50%">
-<h4>⚙️ Backend & APIs</h4>
+<h4> Backend & APIs</h4>
 <p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/.NET_/_ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
 </p>
-<h4>🗄️ Databases, Cloud & DevOps</h4>
+<h4> Databases, Cloud & DevOps</h4>
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
