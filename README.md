@@ -4,8 +4,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Pamoda+Wijesinghe+%F0%9F%91%8B;Associate+Software+Engineer;Salesforce+Developer+%26+Full-Stack+Builder;Open-Source+Contributor" alt="Typing SVG" />
 </a>
 <p align="center">
-<strong>"Build • Code • Innovate" — A Developer with Purpose</strong>
-</p>
 <!-- Social & Action Badges -->
 <p align="center">
 <a href="https://www.linkedin.com/in/pamoda-wijesinghe" target="_blank">
