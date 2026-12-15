@@ -73,7 +73,7 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 </tr>
 </table>
 
-## 🌟 Featured Highlights & Open Source
+## Featured Highlights & Open Source
 
 -  **Certifications & Achievements:** Explore my verified credentials, badges, and milestones in my [My-Achievements repository](https://github.com/PamodaW/My-Achievements).
 - **Developer Assets:** Check out custom developer stickers and visual assets in [Cool-Dev-Assets-By-Pamo](https://github.com/PamodaW/Cool-Dev-Assets-By-Pamo).
