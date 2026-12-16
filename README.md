@@ -32,15 +32,7 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 <table>
 <tr>
 <td valign="top" width="50%">
-<h4> Salesforce Ecosystem</h4>
-<p>
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square" />
-<img src="https://img.shields.io/badge/Apex-1798C1?style=flat-square" />
-<img src="https://img.shields.io/badge/LWC-032D60?style=flat-square" />
-<img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat-square" />
-<img src="https://img.shields.io/badge/Visualforce-1589EE?style=flat-square" />
-<img src="https://img.shields.io/badge/Flow_Builder-0070D2?style=flat-square" />
-</p>
+
 <h4> Frontend Development</h4>
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -50,8 +42,6 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
 </p>
-</td>
-<td valign="top" width="50%">
 <h4> Backend & APIs</h4>
 <p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
@@ -59,6 +49,9 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/.NET_/_ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
 </p>
+</td>
+<td valign="top" width="50%">
+
 <h4> Databases, Cloud & DevOps</h4>
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
@@ -68,6 +61,15 @@ I am an Associate Software Engineer based in Sri Lanka with 4+ years of hands-on
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+</p>
+  <h4> Salesforce Ecosystem</h4>
+<p>
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square" />
+<img src="https://img.shields.io/badge/Apex-1798C1?style=flat-square" />
+<img src="https://img.shields.io/badge/LWC-032D60?style=flat-square" />
+<img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat-square" />
+<img src="https://img.shields.io/badge/Visualforce-1589EE?style=flat-square" />
+<img src="https://img.shields.io/badge/Flow_Builder-0070D2?style=flat-square" />
 </p>
 </td>
 </tr>
